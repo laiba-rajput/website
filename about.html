@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>About Us</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- <link href="css/styles.css" rel="stylesheet"> -->
+   <style>
+    /* ===== General Reset ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f9f9f9;
+}
+
+/* ===== Top Bar ===== */
+.top-bar {
+    background: darkred;
+    color: white;
+    font-size: 14px;
+    padding: 6px 0;
+}
+
+.top-bar .inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.top-bar .left a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.top-bar .right span {
+    margin-right: 10px;
+}
+
+.top-bar .donate-now {
+    background: white;
+    color: darkred;
+    padding: 5px 12px;
+    border-radius: 4px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.top-bar .donate-now:hover {
+    background: #ffe6e6;
+}
+
+/* ===== Navbar ===== */
+.navbar-brand img {
+    height: 60px;
+}
+
+.navbar-nav .nav-link {
+    font-weight: bold;
+    color: #333 !important;
+}
+
+.navbar-nav .nav-link.active,
+.navbar-nav .nav-link:hover {
+    color: darkred !important;
+}
+
+/* ===== Donate Banner ===== */
+.donate-banner {
+    background: url('https://picsum.photos/seed/banner/1600/400') center/cover no-repeat;
+    color: white;
+    font-size: 28px;
+    font-weight: bold;
+    text-align: center;
+    padding: 50px 0;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.7);
+}
+
+/* ===== Content Container ===== */
+.container-card {
+    background: white;
+    margin: 30px auto;
+    padding: 30px;
+    max-width: 1100px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.container-card h3 {
+    color: darkred;
+    margin-bottom: 15px;
+}
+
+.container-card h5 {
+    color: #b30000;
+    margin-top: 20px;
+}
+
+/* ===== Footer ===== */
+.page-footer {
+    background: #333;
+    color: white;
+    padding: 15px 0;
+    text-align: center;
+    font-size: 14px;
+}
+
+   </style>
+</head>
+<body>
+  <!-- top-bar + navbar (same as index) -->
+  <div class="top-bar">
+    <div class="inner container">
+      <div class="left"><a href="index.html">Fatimid Foundation UK</a></div>
+      <div class="right">
+        <span>📍 393 Britto Road, Garden East, Karachi</span>
+        <span class="ms-3">📞 +92-21-32253323</span>
+        <a class="donate-now ms-3" href="index.html">DONATE NOW</a>
+      </div>
+    </div>
+  </div>
+
+  <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <img src="img1.png" alt="logo">
+      </a>
+      <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navMenu2">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu2">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">HOME</a></li>
+          <li class="nav-item"><a class="nav-link active" href="about.html">ABOUT</a></li>
+          <li class="nav-item"><a class="nav-link" href="haemophilia.html">HAEMOPHILIA</a></li>
+          <li class="nav-item"><a class="nav-link" href="thalassemia.html">THALASSEMIA</a></li>
+          <li class="nav-item"><a class="nav-link" href="media-gallery.html">MEDIA GALLERY</a></li>
+          <li class="nav-item"><a class="nav-link" href="publications.html">PUBLICATIONS</a></li>
+          <li class="nav-item"><a class="nav-link" href="events.html">EVENTS</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">CONTACT US</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <div class="donate-banner">ABOUT US</div>
+
+  <div class="container-card">
+    <div class="row g-4">
+      <div class="col-md-5">
+        <img src="img2.png" alt="about image" class="img-fluid rounded">
+      </div>
+      <div class="col-md-7">
+        <h3>Who We Are</h3>
+        <p>Fatimid Foundation is a sample organization dedicated to blood donation, patient care and awareness. (Replace this paragraph with real content.)</p>
+        <h5>Our Mission</h5>
+        <p>To increase voluntary blood donation and provide quality services to patients in need.</p>
+        <h5>Contact</h5>
+        <p>📞 (+92 21) 32225284 | ✉ kcbmd@fatimid.org</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="page-footer">© Fatimid Foundation — About</div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

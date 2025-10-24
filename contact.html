@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contact Us</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+<style>
+/* ===== Top Bar ===== */
+.top-bar {
+    background: #a80000;
+    color: #fff;
+    padding: 8px 0;
+    font-size: 14px;
+}
+.top-bar a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+}
+.top-bar .right span {
+    font-size: 13px;
+}
+.top-bar .donate-now {
+    background: #fff;
+    color: #a80000;
+    padding: 4px 10px;
+    border-radius: 4px;
+    font-weight: bold;
+}
+.top-bar .donate-now:hover {
+    background: #f8f8f8;
+}
+
+/* ===== Navbar ===== */
+.navbar-brand img {
+    height: 50px;
+}
+.nav-link {
+    font-weight: 600;
+    color: #333 !important;
+}
+.nav-link.active,
+.nav-link:hover {
+    color: #a80000 !important;
+}
+
+/* ===== Banner ===== */
+.donate-banner {
+    background: #a80000;
+    color: #fff;
+    padding: 40px;
+    text-align: center;
+    font-size: 26px;
+    font-weight: bold;
+}
+
+/* ===== Container Card ===== */
+.container-card {
+    background: #fff;
+    padding: 30px;
+    margin: 30px auto;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    max-width: 900px;
+}
+
+/* ===== Contact Page Specific ===== */
+.container-card h4 {
+    color: #a80000;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+.container-card p {
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 8px;
+}
+form .form-label {
+    font-weight: 600;
+    font-size: 14px;
+}
+form .form-control {
+    border-radius: 4px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+
+/* ===== Button ===== */
+.btn-maroon {
+    background: #a80000;
+    color: #fff;
+    padding: 8px 20px;
+    border: none;
+    border-radius: 4px;
+    font-weight: bold;
+}
+.btn-maroon:hover {
+    background: #800000;
+}
+</style>
+</head>
+<body>
+  <!-- header/navbar -->
+  <div class="top-bar">
+    <div class="inner container d-flex justify-content-between">
+      <div class="left"><a href="index.html">Fatimid Foundation UK</a></div>
+      <div class="right">
+        <span>📍 393 Britto Road</span> 
+        <span class="ms-3">📞 +92-21-32253323</span>
+        <a class="donate-now ms-3" href="index.html">DONATE NOW</a>
+      </div>
+    </div>
+  </div>
+  <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+    <div class="container">
+      <a class="navbar-brand" href="index.html"><img src="https://fatimid.org/wp-content/uploads/2022/08/logo.png" alt="logo"></a>
+      <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navC"><span class="navbar-toggler-icon"></span></button>
+      <div class="collapse navbar-collapse" id="navC">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">HOME</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">ABOUT</a></li>
+          <li class="nav-item"><a class="nav-link" href="haemophilia.html">HAEMOPHILIA</a></li>
+          <li class="nav-item"><a class="nav-link" href="thalassemia.html">THALASSEMIA</a></li>
+          <li class="nav-item"><a class="nav-link" href="media-gallery.html">MEDIA GALLERY</a></li>
+          <li class="nav-item"><a class="nav-link" href="publications.html">PUBLICATIONS</a></li>
+          <li class="nav-item"><a class="nav-link" href="events.html">EVENTS</a></li>
+          <li class="nav-item"><a class="nav-link active" href="contact.html">CONTACT US</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <div class="donate-banner">CONTACT US</div>
+
+  <div class="container-card">
+    <div class="row">
+      <div class="col-md-6">
+        <h4>Get in touch</h4>
+        <p>📍 393 Britto Road, Garden East, Karachi</p>
+        <p>📞 +92-21-32225284, 32253323</p>
+        <p>✉ kcbmd@fatimid.org</p>
+      </div>
+      <div class="col-md-6">
+        <form>
+          <div class="mb-2">
+            <label class="form-label">Your Name</label>
+            <input class="form-control" type="text" required>
+          </div>
+          <div class="mb-2">
+            <label class="form-label">Email</label>
+            <input class="form-control" type="email" required>
+          </div>
+          <div class="mb-2">
+            <label class="form-label">Message</label>
+            <textarea class="form-control" rows="4" required></textarea>
+          </div>
+          <button class="btn-maroon" type="submit">SEND MESSAGE</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <div class="page-footer text-center py-3">© Fatimid Foundation — Contact</div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

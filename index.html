@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Donate Blood - Fatimid Foundation</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+    }
+    /* Top header */
+    .top-bar {
+      background-color: #fff;
+      padding: 5px 0;
+      font-size: 14px;
+      border-bottom: 1px solid #ddd;
+    }
+    .top-bar a {
+      text-decoration: none;
+      color: #800000;
+      font-weight: bold;
+      padding: 5px 10px;
+      border-radius: 4px;
+    }
+    .top-bar a:hover {
+      background-color: #ffb400;
+      color: white;
+    }
+    /* Logo & Navbar */
+    .navbar {
+      padding: 0;
+    }
+    .navbar-brand img {
+      height: 60px;
+    }
+    /* Donate Banner */
+    .donate-banner {
+      background-color: #ffb400;
+      color: white;
+      padding: 10px;
+      text-align: center;
+      font-weight: bold;
+      font-size: 20px;
+    }
+    /* Become Donor Section */
+    .become-donor {
+      background-color: #800000;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    .become-donor p {
+      margin: 5px 0;
+    }
+    /* Form */
+    .form-container {
+      max-width: 1000px;
+      margin: 30px auto;
+      background: white;
+      padding: 25px;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    .form-title {
+      text-align: center;
+      font-size: 24px;
+      font-weight: bold;
+      color: #800000;
+      margin-bottom: 20px;
+    }
+    label {
+      font-weight: bold;
+    }
+    button {
+      background-color: #800000;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 4px;
+    }
+    button:hover {
+      background-color: #a52a2a;
+    }
+  </style>
+</head>
+<body>
+
+<!-- Top bar -->
+<div class="top-bar text-center">
+  <a href="#">Fatimid Foundation UK</a>
+  <span class="ms-2 me-2">|</span>
+  <strong>📍 393 Britto Road, Garden East, Karachi, 74800 | 📞 +92-21-32253323</strong>
+</div>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+  <div class="container">
+    <a class="navbar-brand" href="#">
+      <img src="img1.png" alt="BLOOD DONATION">
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+     <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="index.html">HOME</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">ABOUT</a></li>
+          <li class="nav-item"><a class="nav-link" href="haemophilia.html">HAEMOPHILIA</a></li>
+          <li class="nav-item"><a class="nav-link" href="thalassemia.html">THALASSEMIA</a></li>
+          <li class="nav-item"><a class="nav-link" href="media-gallery.html">MEDIA GALLERY</a></li>
+          <li class="nav-item"><a class="nav-link" href="publications.html">PUBLICATIONS</a></li>
+          <li class="nav-item"><a class="nav-link" href="events.html">EVENTS</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">CONTACT US</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+<!-- Donate Banner -->
+<div class="donate-banner">DONATE BLOOD</div>
+
+<!-- Become Donor -->
+<div class="become-donor">
+  <h3>BECOME A BLOOD DONOR</h3>
+  <p>Visit our Centers or contact our Blood Management Team.</p>
+  <p>📞 (+92 21) 32225284, 32253323 | ✉ kcbmd@fatimid.org</p>
+</div>
+
+<!-- Form -->
+<div class="form-container">
+  <div class="form-title">BLOOD DONATION FORM</div>
+  <form>
+    <div class="row g-3">
+      <div class="col-md-6">
+        <label>Full Name *</label>
+        <input type="text" class="form-control" required>
+      </div>
+      <div class="col-md-6">
+        <label>Address *</label>
+        <input type="text" class="form-control" required>
+      </div>
+      <div class="col-md-6">
+        <label>Age *</label>
+        <input type="number" class="form-control" required>
+      </div>
+      <div class="col-md-6">
+        <label>Last blood donation date *</label>
+        <input type="date" class="form-control" required>
+      </div>
+      <div class="col-md-6">
+        <label>Contact Number *</label>
+        <input type="tel" class="form-control" required>
+      </div>
+      <div class="col-md-6">
+        <label>Email *</label>
+        <input type="email" class="form-control" required>
+      </div>
+      <div class="col-md-6">
+        <label>Blood Group (Optional)</label>
+        <select class="form-select">
+          <option value="">Select</option>
+          <option>A+</option>
+          <option>A-</option>
+          <option>B+</option>
+          <option>B-</option>
+          <option>O+</option>
+          <option>O-</option>
+          <option>AB+</option>
+          <option>AB-</option>
+        </select>
+      </div>
+      <div class="col-md-6">
+        <label>Any Current Disease</label>
+        <input type="text" class="form-control">
+      </div>
+      <div class="col-12">
+        <label>Current medications</label>
+        <input type="text" class="form-control">
+      </div>
+      <div class="col-12">
+        <label>Other Note (Optional)</label>
+        <textarea class="form-control"></textarea>
+      </div>
+      <div class="col-12 text-center mt-3">
+        <button type="submit">SUBMIT</button>
+      </div>
+    </div>
+  </form>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
